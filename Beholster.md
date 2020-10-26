@@ -13,7 +13,7 @@ Beholster | 1072.5 | Gungeon Proper
 
 ![Beholster](https://cdnb.artstation.com/p/assets/images/images/012/244/877/large/arky-fitzwater-beholster.jpg?1533793219)
 
-### Sphere of Many Guns
+**Sphere of Many Guns**
 
 >A fiend from the deep. The Beholster wields six guns simultaneously, with each more fearsome than the last.
 Its great eye is capable of emitting a beam of great energy, but it cannot turn quickly while firing.
