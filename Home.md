@@ -1,3 +1,3 @@
-Welcome to the Github_VictorSabariego_2A wiki!
+Welcome to the Micro Enter The Gungeon Wiki
 
 [Index](Enter-The-Gungeon-Bosses)
