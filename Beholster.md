@@ -15,5 +15,5 @@ Beholster | 1072.5 | Gungeon Proper
 
 **Sphere of Many Guns**
 
->A fiend from the deep. The Beholster wields six guns simultaneously, with each more fearsome than the last.
+>A friend from the deep. The Beholster wields six guns simultaneously, with each more fearsome than the last.
 Its great eye is capable of emitting a beam of great energy, but it cannot turn quickly while firing.
